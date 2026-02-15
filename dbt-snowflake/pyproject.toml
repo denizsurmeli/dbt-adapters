@@ -34,6 +34,14 @@ dependencies = [
     "agate",
 ]
 
+[project.optional-dependencies]
+cache = [
+    "fakesnow>=0.9.0",
+    "duckdb>=1.0.0",
+    "sqlglot>=27.0,<28.0",
+    "pyarrow>=14.0.0",
+]
+
 [project.urls]
 Homepage = "https://github.com/dbt-labs/dbt-adapters/tree/main/dbt-snowflake"
 Documentation = "https://docs.getdbt.com"
